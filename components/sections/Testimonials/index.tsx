@@ -60,10 +60,10 @@ export default function Testimonials({
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: idx * 0.06 }}
                 whileHover={{ y: -5 }}
-                className="relative bg-white rounded-2xl p-7 border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between overflow-hidden"
+                className="group relative bg-white rounded-2xl p-7 border border-slate-200/80 hover:border-[#0066ff]/40 hover:bg-gradient-to-br hover:from-white hover:to-[#f0f6ff] shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between overflow-hidden"
               >
                 <div>
-                  <div className="w-11 h-11 rounded-xl bg-[#eef4ff] text-[#0066ff] flex items-center justify-center mb-5">
+                  <div className="w-11 h-11 rounded-xl bg-[#eef4ff] text-[#0066ff] group-hover:bg-[#0066ff] group-hover:text-white group-hover:scale-105 flex items-center justify-center mb-5 transition-all duration-300">
                     <svg
                       className="w-5 h-5 fill-current"
                       viewBox="0 0 24 24"
@@ -92,7 +92,7 @@ export default function Testimonials({
                       className="w-12 h-12 rounded-xl object-cover object-top shrink-0 border border-slate-100"
                     />
                     <div>
-                      <h4 className="font-bold text-[#0b1b36] text-sm">
+                      <h4 className="font-bold text-[#0b1b36] group-hover:text-[#0066ff] text-sm transition-colors">
                         {t.name}
                       </h4>
                       <p className="text-xs text-slate-500">{t.role}</p>
@@ -103,7 +103,7 @@ export default function Testimonials({
                 {/* Subtle bottom-right corner accent */}
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute -bottom-5 -right-5 w-16 h-16 rounded-tl-3xl bg-[#eef4ff]"
+                  className="pointer-events-none absolute -bottom-5 -right-5 w-16 h-16 rounded-tl-3xl bg-[#eef4ff] group-hover:bg-[#0066ff]/20 transition-colors duration-300"
                 />
               </motion.article>
             ))}

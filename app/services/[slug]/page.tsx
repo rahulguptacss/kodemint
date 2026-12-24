@@ -54,7 +54,7 @@ export default async function ServiceDetailPage({
         <section className="py-14 sm:py-20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-[310px_1fr] gap-8 lg:gap-10 items-start">
             {/* Left Sticky Sidebar */}
-            <aside className="space-y-6 lg:sticky lg:top-24">
+            <aside className="space-y-6 lg:sticky lg:top-24 order-2 lg:order-1">
               {/* Our Services List */}
               <div className="bg-[#f4f7fc] rounded-2xl p-6 border border-slate-100">
                 <h3 className="text-lg font-bold text-[#0b1b36] mb-4">
@@ -105,7 +105,7 @@ export default async function ServiceDetailPage({
             </aside>
 
             {/* Right Main Content */}
-            <div className="space-y-7">
+            <div className="space-y-7 order-1 lg:order-2">
               <div className="rounded-2xl overflow-hidden shadow-md border border-slate-100">
                 <img
                   src={service.image}

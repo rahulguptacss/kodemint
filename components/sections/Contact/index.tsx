@@ -173,15 +173,35 @@ export default function Contact({ data }: { data: ContactSectionData }) {
         </div>
 
         {/* Bottom Map */}
-        <div className="mt-12 rounded-2xl overflow-hidden border border-slate-200 shadow-sm h-72 sm:h-80">
-          <iframe
-            title="Office Location Map"
-            src={`https://maps.google.com/maps?q=${encodeURIComponent(
-              data.address
-            )}&z=13&output=embed`}
-            className="w-full h-full border-0"
-            loading="lazy"
-          />
+        <div className="mt-12 rounded-2xl overflow-hidden border border-slate-200/80 shadow-md bg-[#f4f7fc]">
+          <div className="px-5 py-3.5 bg-white border-b border-slate-100 flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#0b1b36]">
+              <MapPin className="w-4 h-4 text-[#0066ff] shrink-0" />
+              <span>{data.address}</span>
+            </div>
+            <a
+              href={`https://maps.google.com/?q=${encodeURIComponent(
+                data.address
+              )}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 text-xs font-semibold text-[#0066ff] hover:underline"
+            >
+              <span>Open in Google Maps</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </a>
+          </div>
+          <div className="relative w-full h-[260px] sm:h-[360px]">
+            <iframe
+              title="Office Location Map"
+              width="100%"
+              height="100%"
+              src={`https://maps.google.com/maps?q=${encodeURIComponent(
+                data.address
+              )}&z=13&output=embed`}
+              className="w-full h-full border-0 block"
+            />
+          </div>
         </div>
       </div>
     </section>
