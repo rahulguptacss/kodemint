@@ -6,8 +6,8 @@
     },
     "Header": {
       "topbar": {
-        "email": "info@kodemint.com",
-        "phone": "+91 98765 43210",
+        "email": "info@xyz.com",
+        "phone": "+100000000000",
         "socials": [
           {
             "icon": "facebook",
@@ -1510,9 +1510,9 @@
               "title": "Get In",
               "title_highlight": "Touch",
               "subtitle": "Have a project in mind? Reach out to our team for a free consultation.",
-              "phone": "+91 98765 43210",
-              "email": "info@kodemint.com",
-              "address": "Suite 402, Tech Park, Cyber City, Gurugram, India",
+              "phone": "+100000000000",
+              "email": "info@xyz.com",
+              "address": "123 Education Lane, New York, NY 10001",
               "hours": "Mon – Sat: 9:30 AM – 7:00 PM"
             },
             "legal": {
