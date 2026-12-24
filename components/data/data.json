@@ -1,0 +1,1816 @@
+{
+  "common": {
+    "meta": {
+      "title": "KODEMINT | End-to-End IT Solutions & Cyber Security",
+      "description": "Building scalable, reliable, and cost-effective technology solutions to accelerate your business growth."
+    },
+    "Header": {
+      "topbar": {
+        "email": "info@kodemint.com",
+        "phone": "+91 98765 43210",
+        "socials": [
+          {
+            "icon": "facebook",
+            "href": "https://www.facebook.com"
+          },
+          {
+            "icon": "linkedin",
+            "href": "https://www.linkedin.com"
+          },
+          {
+            "icon": "instagram",
+            "href": "https://www.instagram.com"
+          },
+          {
+            "icon": "youtube",
+            "href": "https://www.youtube.com"
+          }
+        ]
+      },
+      "logo_image": "/logo/logo.webp",
+      "logo_text": "KODEMINT",
+      "links": [
+        {
+          "name": "Home",
+          "href": "/"
+        },
+        {
+          "name": "About Us",
+          "href": "/about",
+          "sublinks": [
+            {
+              "name": "Mission & Vision",
+              "href": "/mission-vision"
+            },
+            {
+              "name": "Why Choose Us",
+              "href": "/why-choose-us"
+            }
+          ]
+        },
+        {
+          "name": "Services",
+          "href": "/services"
+        },
+        {
+          "name": "Our Team",
+          "href": "/team"
+        },
+        {
+          "name": "Testimonials",
+          "href": "/testimonials"
+        },
+        {
+          "name": "Pages",
+          "href": "/faq",
+          "sublinks": [
+            {
+              "name": "FAQs",
+              "href": "/faq"
+            },
+            {
+              "name": "Awards",
+              "href": "/awards"
+            },
+            {
+              "name": "Our Projects",
+              "href": "/projects"
+            }
+          ]
+        },
+        {
+          "name": "Blogs",
+          "href": "/blog"
+        },
+        {
+          "name": "Contact Us",
+          "href": "/contact"
+        }
+      ],
+      "button_text": "Enquire Now",
+      "button_link": "/enquire"
+    },
+    "Footer": {
+      "logo_image": "/logo/logo-w.webp",
+      "logo_text": "KODEMINT",
+      "description": "Delivering reliable and innovative IT services and technology solutions to help businesses grow.",
+      "socials": [
+        {
+          "icon": "facebook",
+          "href": "https://www.facebook.com"
+        },
+        {
+          "icon": "linkedin",
+          "href": "https://www.linkedin.com"
+        },
+        {
+          "icon": "youtube",
+          "href": "https://www.youtube.com"
+        }
+      ],
+      "quick_links_title": "Quick Links",
+      "quick_links": [
+        {
+          "name": "Home",
+          "href": "/"
+        },
+        {
+          "name": "About Us",
+          "href": "/about"
+        },
+        {
+          "name": "Services",
+          "href": "/services"
+        },
+        {
+          "name": "Mission and Vision",
+          "href": "/mission-vision"
+        },
+        {
+          "name": "Awards",
+          "href": "/awards"
+        }
+      ],
+      "company_links_title": "Company",
+      "company_links": [
+        {
+          "name": "Why Choose us",
+          "href": "/why-choose-us"
+        },
+        {
+          "name": "Our Team",
+          "href": "/team"
+        },
+        {
+          "name": "Testimonials",
+          "href": "/testimonials"
+        },
+        {
+          "name": "Faqs",
+          "href": "/faq"
+        }
+      ],
+      "resources_links_title": "Resources",
+      "resources_links": [
+        {
+          "name": "Blogs",
+          "href": "/blog"
+        },
+        {
+          "name": "Contact Us",
+          "href": "/contact"
+        },
+        {
+          "name": "Enquire Now",
+          "href": "/enquire"
+        }
+      ],
+      "legal_links_title": "Legal",
+      "legal_links": [
+        {
+          "name": "Privacy Policy",
+          "href": "/privacy-policy"
+        },
+        {
+          "name": "Terms and Conditions",
+          "href": "/terms-conditions"
+        },
+        {
+          "name": "Disclaimer",
+          "href": "/disclaimer"
+        }
+      ],
+      "copyright": "Copyright © 2026. All rights reserved. Powered by ",
+      "powered_by": {
+        "label": "Lestow",
+        "href": "https://lestow.com"
+      }
+    }
+  },
+  "categories": {
+    "ITServices": {
+      "templateComponents": {
+        "template-1": {
+          "pages": {
+            "home": {
+              "metadata": {
+                "title": "KODEMINT | End-to-End IT Solutions & Cyber Security",
+                "description": "Building scalable, reliable, and cost-effective technology solutions to accelerate your business growth."
+              },
+              "components": [
+                {
+                  "key": "HeroSection",
+                  "component": "Hero"
+                },
+                {
+                  "key": "AboutSection",
+                  "component": "About"
+                },
+                {
+                  "key": "ServicesSection",
+                  "component": "Services"
+                },
+                {
+                  "key": "ProcessSection",
+                  "component": "Process"
+                },
+                {
+                  "key": "CtaBannerSection",
+                  "component": "CtaBanner"
+                },
+                {
+                  "key": "TestimonialsSection",
+                  "component": "Testimonials"
+                },
+                {
+                  "key": "BlogSection",
+                  "component": "Blog"
+                }
+              ]
+            },
+            "about": {
+              "metadata": {
+                "title": "About Us | KODEMINT",
+                "description": "Learn about KODEMINT, your trusted partner for IT & Cyber Security solutions."
+              },
+              "components": [
+                {
+                  "key": "AboutSection",
+                  "component": "About"
+                },
+                {
+                  "key": "ProcessSection",
+                  "component": "Process"
+                },
+                {
+                  "key": "CtaBannerSection",
+                  "component": "CtaBanner"
+                },
+                {
+                  "key": "TestimonialsSection",
+                  "component": "Testimonials"
+                }
+              ]
+            },
+            "services": {
+              "metadata": {
+                "title": "Our Services | KODEMINT",
+                "description": "Explore KODEMINT Web Development, Cyber Security, and UI/UX Design services."
+              },
+              "components": [
+                {
+                  "key": "ServicesSection",
+                  "component": "Services"
+                }
+              ]
+            },
+            "testimonials": {
+              "metadata": {
+                "title": "Testimonials | KODEMINT",
+                "description": "Real feedback from our valued clients who trust KODEMINT."
+              },
+              "components": [
+                {
+                  "key": "TestimonialsSection",
+                  "component": "Testimonials"
+                }
+              ]
+            },
+            "blog": {
+              "metadata": {
+                "title": "Blogs | KODEMINT",
+                "description": "Stay informed with the latest articles, industry insights, and expert tips."
+              },
+              "components": [
+                {
+                  "key": "BlogSection",
+                  "component": "Blog"
+                }
+              ]
+            },
+            "enquire": {
+              "metadata": {
+                "title": "Enquire Now | KODEMINT",
+                "description": "Have a project in mind? Reach out to our team for a free consultation."
+              },
+              "components": [
+                {
+                  "key": "EnquireSection",
+                  "component": "Enquire"
+                }
+              ]
+            },
+            "mission-vision": {
+              "metadata": {
+                "title": "Mission and Vision | KODEMINT",
+                "description": "Our mission and vision at KODEMINT."
+              },
+              "components": [
+                {
+                  "key": "MissionSection",
+                  "component": "Mission"
+                },
+                {
+                  "key": "VisionSection",
+                  "component": "Vision"
+                },
+                {
+                  "key": "CtaBannerSection",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "awards": {
+              "metadata": {
+                "title": "Awards & Recognition | KODEMINT",
+                "description": "Awards and recognition earned by KODEMINT."
+              },
+              "components": [
+                {
+                  "key": "AwardsSection",
+                  "component": "Awards"
+                }
+              ]
+            },
+            "why-choose-us": {
+              "metadata": {
+                "title": "Why Choose Us | KODEMINT",
+                "description": "Discover why businesses trust KODEMINT for IT & Cyber Security."
+              },
+              "components": [
+                {
+                  "key": "WhyChooseUsSection",
+                  "component": "WhyChooseUs"
+                },
+                {
+                  "key": "CtaBannerSection",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "faq": {
+              "metadata": {
+                "title": "FAQs | KODEMINT",
+                "description": "Frequently asked questions at KODEMINT."
+              },
+              "components": [
+                {
+                  "key": "FaqSection",
+                  "component": "Faq"
+                },
+                {
+                  "key": "CtaBannerSection",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "team": {
+              "metadata": {
+                "title": "Our Team | KODEMINT",
+                "description": "Meet our expert team at KODEMINT."
+              },
+              "components": [
+                {
+                  "key": "TeamSection",
+                  "component": "Team"
+                },
+                {
+                  "key": "CtaBannerSection",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "contact": {
+              "metadata": {
+                "title": "Contact Us | KODEMINT",
+                "description": "Have a project in mind? Reach out to our team for a free consultation."
+              },
+              "components": [
+                {
+                  "key": "ContactSection",
+                  "component": "Contact"
+                }
+              ]
+            },
+            "projects": {
+              "metadata": {
+                "title": "Our Projects | KODEMINT",
+                "description": "Explore our latest IT and technology projects at KODEMINT."
+              },
+              "components": [
+                {
+                  "key": "ProjectsSection",
+                  "component": "Projects"
+                }
+              ]
+            },
+            "privacy-policy": {
+              "metadata": {
+                "title": "Privacy Policy | KODEMINT",
+                "description": "Privacy Policy of KODEMINT."
+              },
+              "components": [
+                {
+                  "key": "LegalSection",
+                  "component": "Legal"
+                }
+              ]
+            },
+            "terms-conditions": {
+              "metadata": {
+                "title": "Terms and Conditions | KODEMINT",
+                "description": "Terms and Conditions of KODEMINT."
+              },
+              "components": [
+                {
+                  "key": "LegalSection",
+                  "component": "Legal"
+                }
+              ]
+            },
+            "disclaimer": {
+              "metadata": {
+                "title": "Disclaimer | KODEMINT",
+                "description": "Disclaimer of KODEMINT."
+              },
+              "components": [
+                {
+                  "key": "LegalSection",
+                  "component": "Legal"
+                }
+              ]
+            }
+          },
+          "sections": {
+            "hero": {
+              "slides": [
+                {
+                  "eyebrow": "BUILDING SCALABLE",
+                  "title_line1": "END-TO-END",
+                  "title_highlight": "IT",
+                  "title_end": "SOLUTIONS",
+                  "description": "Innovative, reliable, and cost-effective technology solutions to accelerate your business growth.",
+                  "button_text": "Explore Services",
+                  "button_link": "/services",
+                  "image": "/banner/banner-1.webp"
+                },
+                {
+                  "eyebrow": "ENTERPRISE GRADE",
+                  "title_line1": "NEXT-GEN",
+                  "title_highlight": "CYBER",
+                  "title_end": "SECURITY",
+                  "description": "Comprehensive security architecture and cloud-native engineering built to protect your digital assets.",
+                  "button_text": "Explore Services",
+                  "button_link": "/services/cyber-security",
+                  "image": "/banner/banner-2.webp"
+                }
+              ]
+            },
+            "about": {
+              "eyebrow": "ABOUT US",
+              "title": "Your Trusted Partner for",
+              "title_highlight": "IT & Cyber Security",
+              "title_end": "Solutions",
+              "description": "At KODEMINT, we deliver reliable, secure, and scalable technology solutions that help businesses grow, stay protected, and operate with greater efficiency.",
+              "image_main": "/about/ab1.webp",
+              "image_secondary": "/about/ab.webp",
+              "experience_number": "10+",
+              "experience_label": "Years of Experience",
+              "features": [
+                {
+                  "icon": "code",
+                  "title": "Custom IT Solutions"
+                },
+                {
+                  "icon": "shield",
+                  "title": "Advanced Cyber Security"
+                },
+                {
+                  "icon": "layers",
+                  "title": "Scalable & Future-Ready Services"
+                }
+              ],
+              "button_text": "Learn More",
+              "button_link": "/about"
+            },
+            "services": {
+              "eyebrow": "OUR SERVICES",
+              "title": "Preparing for Your Success, We Provide Truly",
+              "title_highlight": "IT Solutions.",
+              "items": [
+                {
+                  "slug": "web-development",
+                  "icon": "code",
+                  "title": "Web Development",
+                  "description": "Custom, scalable, and high-performance web applications to grow your business online.",
+                  "full_description": "We architect and build modern, responsive, and high-converting web applications tailored to your business goals using Next.js, React, Node.js, and cloud-native APIs.",
+                  "features": [
+                    "Custom Full-Stack Web Applications",
+                    "E-Commerce & SaaS Platforms",
+                    "API Integration & Microservices",
+                    "Performance & SEO Optimization"
+                  ],
+                  "image": "/services/web-development.webp",
+                  "button_text": "Read More",
+                  "pillars": [
+                    {
+                      "icon": "target",
+                      "title": "Modern Architecture",
+                      "text": "Clean, modular codebases built for speed, SEO, and maintainability."
+                    },
+                    {
+                      "icon": "settings",
+                      "title": "API & Integrations",
+                      "text": "Seamless connectivity with payment gateways, CRMs, and third-party APIs."
+                    },
+                    {
+                      "icon": "trending",
+                      "title": "Scalable Performance",
+                      "text": "Optimized caching and cloud hosting for effortless traffic growth."
+                    }
+                  ]
+                },
+                {
+                  "slug": "cyber-security",
+                  "icon": "shield",
+                  "title": "Cyber Security",
+                  "description": "Comprehensive security solutions to protect your data, systems, and business operations.",
+                  "full_description": "Safeguard your enterprise infrastructure with proactive threat monitoring, penetration testing, zero-trust architecture, and compliance-ready security frameworks.",
+                  "features": [
+                    "Vulnerability Assessment & Penetration Testing",
+                    "24/7 Threat Monitoring & Incident Response",
+                    "Cloud & Network Security Hardening",
+                    "ISO 27001 & SOC2 Compliance Readiness"
+                  ],
+                  "image": "/services/cyber-security.webp",
+                  "button_text": "Read More",
+                  "pillars": [
+                    {
+                      "icon": "target",
+                      "title": "Threat Prevention",
+                      "text": "Proactive vulnerability scanning and zero-trust network hardening."
+                    },
+                    {
+                      "icon": "settings",
+                      "title": "Compliance & Audits",
+                      "text": "End-to-end readiness for ISO 27001, SOC 2, and GDPR standards."
+                    },
+                    {
+                      "icon": "trending",
+                      "title": "24/7 Monitoring",
+                      "text": "Continuous incident detection and rapid response to protect operations."
+                    }
+                  ]
+                },
+                {
+                  "slug": "ui-ux-design",
+                  "icon": "ux",
+                  "title": "UI/UX Design",
+                  "description": "User-focused, intuitive, and modern designs that deliver seamless digital experiences.",
+                  "full_description": "Our design team crafts research-backed interfaces, interactive prototypes, and cohesive design systems that delight users and drive measurable engagement.",
+                  "features": [
+                    "User Research & Journey Mapping",
+                    "Wireframing & Interactive Prototyping",
+                    "Enterprise Design Systems",
+                    "Usability Testing & Conversion Optimization"
+                  ],
+                  "image": "/services/ui-ux-design.webp",
+                  "button_text": "Read More",
+                  "pillars": [
+                    {
+                      "icon": "target",
+                      "title": "User Research",
+                      "text": "Data-driven personas and journey maps tailored to your audience."
+                    },
+                    {
+                      "icon": "settings",
+                      "title": "Design Systems",
+                      "text": "Reusable component libraries ensuring visual consistency across screens."
+                    },
+                    {
+                      "icon": "trending",
+                      "title": "Conversion Focus",
+                      "text": "Intuitive user flows crafted to boost engagement and retention."
+                    }
+                  ]
+                },
+                {
+                  "slug": "cloud-solutions",
+                  "icon": "cloud",
+                  "title": "Cloud Solutions",
+                  "description": "Scalable cloud architecture, migration, and DevOps automation for modern enterprises.",
+                  "full_description": "We design, migrate, and manage resilient cloud infrastructure across AWS, Azure, and GCP with automated CI/CD and zero-downtime scaling.",
+                  "features": [
+                    "Cloud Migration & Architecture",
+                    "Kubernetes & Containerization",
+                    "CI/CD Pipeline Automation",
+                    "24/7 Cloud Monitoring"
+                  ],
+                  "image": "/services/cloud-solutions.webp",
+                  "button_text": "Read More",
+                  "pillars": [
+                    {
+                      "icon": "target",
+                      "title": "Cloud Migration",
+                      "text": "Zero-downtime transitions from legacy servers to AWS, Azure, or GCP."
+                    },
+                    {
+                      "icon": "settings",
+                      "title": "DevOps Automation",
+                      "text": "Automated CI/CD pipelines and infrastructure-as-code deployments."
+                    },
+                    {
+                      "icon": "trending",
+                      "title": "Cost Optimization",
+                      "text": "Right-sized cloud resources that scale automatically with demand."
+                    }
+                  ]
+                },
+                {
+                  "slug": "mobile-app-development",
+                  "icon": "mobile",
+                  "title": "Mobile App Development",
+                  "description": "High-performance iOS and Android applications built for seamless user engagement.",
+                  "full_description": "From native mobile experiences to cross-platform React Native and Flutter apps, we deliver fast, secure, and intuitive mobile products.",
+                  "features": [
+                    "iOS & Android Native Apps",
+                    "Cross-Platform React Native",
+                    "App Store & Play Store Launch",
+                    "Offline Sync & Push Notifications"
+                  ],
+                  "image": "/services/mobile-app-development.webp",
+                  "button_text": "Read More",
+                  "pillars": [
+                    {
+                      "icon": "target",
+                      "title": "Cross-Platform Speed",
+                      "text": "Unified React Native and Flutter builds for iOS and Android."
+                    },
+                    {
+                      "icon": "settings",
+                      "title": "Native Performance",
+                      "text": "Smooth 60fps animations, offline sync, and secure local storage."
+                    },
+                    {
+                      "icon": "trending",
+                      "title": "Store Readiness",
+                      "text": "Complete App Store and Play Store submission and release support."
+                    }
+                  ]
+                },
+                {
+                  "slug": "it-consulting",
+                  "icon": "consulting",
+                  "title": "IT Consulting",
+                  "description": "Strategic technology roadmaps and digital transformation guidance for sustainable growth.",
+                  "full_description": "Our senior technology consultants help you modernize legacy systems, optimize IT budgets, and align engineering with business goals.",
+                  "features": [
+                    "Digital Transformation Strategy",
+                    "Legacy System Modernization",
+                    "Architecture & Security Audits",
+                    "Dedicated Tech Advisory"
+                  ],
+                  "image": "/services/it-consulting.webp",
+                  "button_text": "Read More",
+                  "pillars": [
+                    {
+                      "icon": "target",
+                      "title": "Strategic Planning",
+                      "text": "Define clear goals and actionable roadmaps for long-term success."
+                    },
+                    {
+                      "icon": "settings",
+                      "title": "Process Optimization",
+                      "text": "Improve workflows, reduce costs, and increase overall efficiency."
+                    },
+                    {
+                      "icon": "trending",
+                      "title": "Sustainable Growth",
+                      "text": "Build a resilient technology foundation for continuous, scalable growth."
+                    }
+                  ]
+                }
+              ]
+            },
+            "process": {
+              "eyebrow": "OUR PROCESS",
+              "title": "A Simple &",
+              "title_highlight": "Effective Process",
+              "subtitle": "From understanding your needs to delivering the right solution, we follow a clear and streamlined process.",
+              "steps": [
+                {
+                  "step": "01",
+                  "icon": "discover",
+                  "title": "Discover",
+                  "description": "We understand your business goals, challenges, and requirements."
+                },
+                {
+                  "step": "02",
+                  "icon": "plan",
+                  "title": "Plan",
+                  "description": "We craft a strategic and customized solution for your needs."
+                },
+                {
+                  "step": "03",
+                  "icon": "develop",
+                  "title": "Develop",
+                  "description": "We build, test, and refine the solution with a focus on quality and security."
+                },
+                {
+                  "step": "04",
+                  "icon": "deliver",
+                  "title": "Deliver",
+                  "description": "We deploy the solution and ensure smooth, long-term performance."
+                }
+              ]
+            },
+            "cta": {
+              "eyebrow": "LET'S WORK TOGETHER",
+              "title_line1": "Ready to Start Your",
+              "title_highlight": "Next IT",
+              "title_end": "Project?",
+              "description": "Get in touch with our team and turn your ideas into scalable, secure, and high-performance solutions.",
+              "button_text": "Get in Touch",
+              "button_link": "/contact",
+              "image": "/images/cta-laptop.webp"
+            },
+            "testimonials": {
+              "eyebrow": "TESTIMONIALS",
+              "title": "What Our Clients",
+              "title_highlight": "Say",
+              "subtitle": "Real feedback from our valued clients who trust KODEMINT for their IT and digital solutions.",
+              "items": [
+                {
+                  "name": "David Thompson",
+                  "role": "CEO, TechNova",
+                  "quote": "KODEMINT delivered exactly what we needed. Their team is professional, responsive, and highly skilled. Our business has grown significantly with their IT solutions.",
+                  "rating": 5,
+                  "image": "/images/testimonial-1.webp"
+                },
+                {
+                  "name": "Sarah Jenkins",
+                  "role": "CTO, FinEdge Global",
+                  "quote": "Their cyber security audit and cloud migration transformed our operations. We achieved zero downtime and complete compliance ahead of schedule.",
+                  "rating": 5,
+                  "image": "/images/testimonial-2.webp"
+                },
+                {
+                  "name": "Michael Chen",
+                  "role": "Founder, CloudScale",
+                  "quote": "From UI/UX design to full-stack deployment, KODEMINT exceeded every expectation. Their agile process kept us informed at every milestone.",
+                  "rating": 5,
+                  "image": "/images/testimonial-3.webp"
+                },
+                {
+                  "name": "Neha Arora",
+                  "role": "Business Head",
+                  "quote": "Their depth of expertise and structured approach made a real difference. We've seen improved efficiency and stronger performance.",
+                  "rating": 5,
+                  "image": "/team/4.webp"
+                },
+                {
+                  "name": "Arjun Malhotra",
+                  "role": "Director",
+                  "quote": "From planning to execution, everything was seamless. The team was proactive, responsive, and committed to delivering value.",
+                  "rating": 5,
+                  "image": "/team/5.webp"
+                },
+                {
+                  "name": "Ishita Verma",
+                  "role": "Co-Founder",
+                  "quote": "An outstanding partner for our business. Their guidance, industry knowledge, and solution-driven approach exceeded our expectations.",
+                  "rating": 5,
+                  "image": "/team/6.webp"
+                }
+              ]
+            },
+            "blog": {
+              "eyebrow": "OUR BLOGS",
+              "title": "Insights, Trends &",
+              "title_highlight": "Tech Updates",
+              "subtitle": "Stay informed with the latest articles, industry insights, and expert tips.",
+              "items": [
+                {
+                  "slug": "software-development-agility-a-primer",
+                  "day": "09",
+                  "month": "Mar",
+                  "author": "Admin",
+                  "category": "Development",
+                  "title": "Software Development Agility a Primer",
+                  "excerpt": "Explore how agile engineering practices accelerate delivery, reduce technical debt, and improve product quality.",
+                  "content": [
+                    "Modern software teams face constant pressure to ship faster without sacrificing reliability or security. Agile engineering provides the framework to iterate rapidly while keeping business outcomes front and center.",
+                    "By breaking complex initiatives into focused two-week sprints, teams gain continuous feedback from stakeholders and end users, ensuring every release delivers measurable value.",
+                    "At KODEMINT, we pair agile delivery with automated CI/CD pipelines, comprehensive test coverage, and zero-downtime deployments."
+                  ],
+                  "image": "/blog/blog-1.webp",
+                  "read_time": "4 min read",
+                  "highlights": [
+                    {
+                      "icon": "target",
+                      "title": "Sprint Velocity",
+                      "text": "Deliver iterative value every two weeks."
+                    },
+                    {
+                      "icon": "trending",
+                      "title": "CI/CD Automation",
+                      "text": "Ship faster with automated testing and deploys."
+                    },
+                    {
+                      "icon": "layers",
+                      "title": "Clean Codebase",
+                      "text": "Reduce technical debt for long-term agility."
+                    }
+                  ],
+                  "quote": "Agility is not about moving fast recklessly—it is about learning faster than the market."
+                },
+                {
+                  "slug": "ux-ui-designing-the-future-web-design",
+                  "day": "09",
+                  "month": "Mar",
+                  "author": "Admin",
+                  "category": "UI/UX Design",
+                  "title": "UX/UI Designing the Future Web Design",
+                  "excerpt": "Discover the key principles shaping intuitive interfaces, accessibility, and high-converting digital products.",
+                  "content": [
+                    "Great design is invisible—it guides users effortlessly toward their goals while building trust in your brand.",
+                    "From micro-interactions and responsive typography to accessible color contrast, modern UI/UX bridges aesthetics with measurable usability.",
+                    "Our design systems ensure consistency across every touchpoint, empowering engineering teams to ship polished interfaces faster."
+                  ],
+                  "image": "/blog/blog-2.webp",
+                  "read_time": "5 min read",
+                  "highlights": [
+                    {
+                      "icon": "target",
+                      "title": "User Empathy",
+                      "text": "Design around real user journeys and pain points."
+                    },
+                    {
+                      "icon": "trending",
+                      "title": "Higher Conversion",
+                      "text": "Intuitive flows that turn visitors into customers."
+                    },
+                    {
+                      "icon": "layers",
+                      "title": "Design Systems",
+                      "text": "Consistent, accessible components at scale."
+                    }
+                  ],
+                  "quote": "Great UX makes complex technology feel effortless for every user."
+                },
+                {
+                  "slug": "pioneering-contactless-payment-technologies",
+                  "day": "09",
+                  "month": "Mar",
+                  "author": "Admin",
+                  "category": "Technology",
+                  "title": "Pioneering Contactless Payment Technologies",
+                  "excerpt": "Learn how secure tokenization and cloud-native fintech architectures are transforming digital transactions.",
+                  "content": [
+                    "Contactless and instant digital payments have become the standard for modern commerce, demanding sub-second latency and bank-grade encryption.",
+                    "Implementing PCI-DSS compliant APIs, tokenization, and real-time fraud detection protects both merchants and consumers at scale.",
+                    "KODEMINT partners with fintech innovators to build resilient payment gateways and seamless checkout experiences."
+                  ],
+                  "image": "/blog/blog-3.webp",
+                  "read_time": "6 min read",
+                  "highlights": [
+                    {
+                      "icon": "target",
+                      "title": "Instant Checkout",
+                      "text": "Sub-second contactless payment experiences."
+                    },
+                    {
+                      "icon": "trending",
+                      "title": "Tokenized Security",
+                      "text": "PCI-DSS compliant encryption at every layer."
+                    },
+                    {
+                      "icon": "layers",
+                      "title": "Omnichannel Ready",
+                      "text": "Unified payments across web, mobile, and POS."
+                    }
+                  ],
+                  "quote": "Trust and speed are the twin pillars of modern digital payment architecture."
+                },
+                {
+                  "slug": "zero-trust-cyber-security-for-enterprises",
+                  "day": "14",
+                  "month": "Mar",
+                  "author": "Admin",
+                  "category": "Cyber Security",
+                  "title": "Zero-Trust Cyber Security for Enterprises",
+                  "excerpt": "Why perimeter-only defense is no longer enough and how zero-trust protects modern cloud workloads.",
+                  "content": [
+                    "Modern enterprises operate across distributed cloud environments and remote teams, making traditional perimeter security obsolete.",
+                    "A zero-trust architecture verifies every user, device, and API request before granting least-privilege access.",
+                    "At KODEMINT, we help organizations implement continuous authentication, micro-segmentation, and 24/7 threat monitoring."
+                  ],
+                  "image": "/services/cyber-security.webp",
+                  "read_time": "5 min read",
+                  "highlights": [
+                    {
+                      "icon": "target",
+                      "title": "Verify Everything",
+                      "text": "Never trust implicitly—authenticate every request."
+                    },
+                    {
+                      "icon": "trending",
+                      "title": "Rapid Detection",
+                      "text": "24/7 monitoring to stop threats in real time."
+                    },
+                    {
+                      "icon": "layers",
+                      "title": "Micro-Segmentation",
+                      "text": "Isolate workloads to minimize blast radius."
+                    }
+                  ],
+                  "quote": "Zero-trust security turns every endpoint into a resilient line of defense."
+                },
+                {
+                  "slug": "scaling-cloud-infrastructure-with-kubernetes",
+                  "day": "18",
+                  "month": "Mar",
+                  "author": "Admin",
+                  "category": "Cloud",
+                  "title": "Scaling Cloud Infrastructure with Kubernetes",
+                  "excerpt": "Best practices for container orchestration, auto-scaling, and zero-downtime deployments.",
+                  "content": [
+                    "Kubernetes has become the standard for running resilient, containerized microservices at scale.",
+                    "By automating rollouts, health checks, and horizontal pod autoscaling, engineering teams ship faster with higher uptime.",
+                    "Our cloud architects design production-ready clusters tailored to your workload and budget."
+                  ],
+                  "image": "/services/cloud-solutions.webp",
+                  "read_time": "6 min read",
+                  "highlights": [
+                    {
+                      "icon": "target",
+                      "title": "Auto-Scaling",
+                      "text": "Handle traffic spikes without manual intervention."
+                    },
+                    {
+                      "icon": "trending",
+                      "title": "High Availability",
+                      "text": "99.99% uptime with multi-zone redundancy."
+                    },
+                    {
+                      "icon": "layers",
+                      "title": "Cost Efficiency",
+                      "text": "Right-size cloud workloads with container orchestration."
+                    }
+                  ],
+                  "quote": "Kubernetes empowers engineering teams to deploy with confidence at any scale."
+                },
+                {
+                  "slug": "building-high-converting-mobile-apps",
+                  "day": "22",
+                  "month": "Mar",
+                  "author": "Admin",
+                  "category": "Mobile",
+                  "title": "Building High-Converting Mobile Apps",
+                  "excerpt": "How thoughtful mobile UX, offline-first sync, and fast performance drive user retention.",
+                  "content": [
+                    "Users expect mobile apps to launch instantly, feel fluid at 60fps, and work reliably even on spotty networks.",
+                    "Combining React Native or Flutter with clean state management and intuitive navigation boosts retention.",
+                    "KODEMINT builds secure, store-ready iOS and Android applications designed for long-term growth."
+                  ],
+                  "image": "/services/mobile-app-development.webp",
+                  "read_time": "4 min read",
+                  "highlights": [
+                    {
+                      "icon": "target",
+                      "title": "60fps Fluidity",
+                      "text": "Smooth native-feel interactions on iOS and Android."
+                    },
+                    {
+                      "icon": "trending",
+                      "title": "Offline-First Sync",
+                      "text": "Reliable performance even on low connectivity."
+                    },
+                    {
+                      "icon": "layers",
+                      "title": "User Retention",
+                      "text": "Thoughtful onboarding and push engagement."
+                    }
+                  ],
+                  "quote": "The best mobile apps solve a daily problem in seconds with zero friction."
+                }
+              ]
+            },
+            "faq": {
+              "eyebrow": "FAQS",
+              "title": "Frequently Asked",
+              "title_highlight": "Questions",
+              "subtitle": "Find answers to common questions about our IT services, security practices, and engagement models.",
+              "items": [
+                {
+                  "question": "What industries does KODEMINT serve?",
+                  "answer": "We work with startups, mid-market enterprises, fintech, healthcare, e-commerce, and SaaS companies worldwide."
+                },
+                {
+                  "question": "How do you ensure cyber security during development?",
+                  "answer": "We follow OWASP best practices, conduct regular code reviews, automated vulnerability scanning, and end-to-end encryption."
+                },
+                {
+                  "question": "What is your typical project timeline?",
+                  "answer": "Most MVP web applications launch in 4–8 weeks, while enterprise platforms follow a phased agile roadmap."
+                },
+                {
+                  "question": "Do you provide post-launch support and maintenance?",
+                  "answer": "Yes, we offer 24/7 monitoring, SLA-backed maintenance, security patching, and feature enhancements."
+                }
+              ],
+              "image": "/services/it-consulting.webp",
+              "cta_title": "Still Have Questions?",
+              "cta_text": "Our team is here to help you with any queries you may have.",
+              "cta_button": "Contact Us",
+              "cta_href": "/contact"
+            },
+            "team": {
+              "eyebrow": "OUR TEAM",
+              "title": "Meet Our",
+              "title_highlight": "Expert Team",
+              "subtitle": "A talented and passionate team of professionals dedicated to driving innovation, delivering excellence, and ensuring your success.",
+              "members": [
+                {
+                  "slug": "aarav-mehta",
+                  "name": "Aarav Mehta",
+                  "role": "Chief Executive Officer",
+                  "bio": "Aarav Mehta is the Chief Executive Officer at KODEMINT with over 12+ years of leadership experience in scaling enterprise software, cloud platforms, and digital transformation initiatives. He partners closely with clients to align technology strategy with measurable business growth.",
+                  "email": "aarav@kodemint.com",
+                  "expertise": [
+                    "Enterprise Strategy",
+                    "Cloud Architecture",
+                    "Digital Transformation",
+                    "Client Advisory"
+                  ],
+                  "skills": [
+                    {
+                      "name": "Leadership",
+                      "value": 96
+                    },
+                    {
+                      "name": "Cloud Strategy",
+                      "value": 92
+                    },
+                    {
+                      "name": "Product Vision",
+                      "value": 94
+                    }
+                  ],
+                  "image": "/team/1.webp",
+                  "stats": [
+                    {
+                      "icon": "award",
+                      "value": "10+",
+                      "label": "Years of Experience"
+                    },
+                    {
+                      "icon": "users",
+                      "value": "200+",
+                      "label": "Projects Led"
+                    },
+                    {
+                      "icon": "trophy",
+                      "value": "15+",
+                      "label": "Industry Recognitions"
+                    },
+                    {
+                      "icon": "trending",
+                      "value": "98%",
+                      "label": "Client Satisfaction"
+                    }
+                  ],
+                  "about_paragraphs": [
+                    "Under his guidance, KODEMINT has expanded its capabilities, built lasting client relationships, and achieved consistent growth across key markets.",
+                    "He believes in fostering a culture of innovation, collaboration, and continuous improvement to create impactful technology solutions."
+                  ],
+                  "responsibilities": [
+                    "Setting the strategic vision and long-term business direction.",
+                    "Driving innovation, growth, and operational efficiency across the organization.",
+                    "Building and mentoring a high-performing team to deliver exceptional value."
+                  ]
+                },
+                {
+                  "slug": "priya-sharma",
+                  "name": "Priya Sharma",
+                  "role": "Chief Operating Officer",
+                  "bio": "Priya Sharma is the Chief Operating Officer at KODEMINT, bringing 9+ years of expertise in global delivery, agile operations, and enterprise program management. She ensures every engineering engagement is delivered on time with uncompromising quality.",
+                  "email": "priya@kodemint.com",
+                  "expertise": [
+                    "Agile Delivery",
+                    "Operations",
+                    "Risk Management",
+                    "Process Optimization"
+                  ],
+                  "skills": [
+                    {
+                      "name": "Operations",
+                      "value": 95
+                    },
+                    {
+                      "name": "Agile Delivery",
+                      "value": 93
+                    },
+                    {
+                      "name": "Client Relations",
+                      "value": 91
+                    }
+                  ],
+                  "image": "/team/2.webp",
+                  "stats": [
+                    {
+                      "icon": "award",
+                      "value": "9+",
+                      "label": "Years of Experience"
+                    },
+                    {
+                      "icon": "users",
+                      "value": "150+",
+                      "label": "Programs Delivered"
+                    },
+                    {
+                      "icon": "trophy",
+                      "value": "12+",
+                      "label": "Delivery Awards"
+                    },
+                    {
+                      "icon": "trending",
+                      "value": "99%",
+                      "label": "On-Time Delivery"
+                    }
+                  ],
+                  "about_paragraphs": [
+                    "Priya leads global delivery and operations, ensuring every engineering sprint meets strict quality and timeline benchmarks.",
+                    "She champions transparent communication and agile excellence across cross-functional teams."
+                  ],
+                  "responsibilities": [
+                    "Overseeing end-to-end project delivery and SLA compliance.",
+                    "Optimizing internal workflows and resource allocation.",
+                    "Partnering with enterprise clients for seamless onboarding."
+                  ]
+                },
+                {
+                  "slug": "rohan-khanna",
+                  "name": "Rohan Khanna",
+                  "role": "Chief Technology Officer",
+                  "bio": "Rohan Khanna is the Chief Technology Officer at KODEMINT with 11+ years of experience architecting high-availability cloud systems and zero-trust cyber security frameworks. He leads engineering standards, DevSecOps, and scalable platform design.",
+                  "email": "rohan@kodemint.com",
+                  "expertise": [
+                    "System Architecture",
+                    "Cyber Security",
+                    "DevSecOps",
+                    "Microservices"
+                  ],
+                  "skills": [
+                    {
+                      "name": "Architecture",
+                      "value": 97
+                    },
+                    {
+                      "name": "Cyber Security",
+                      "value": 94
+                    },
+                    {
+                      "name": "DevOps",
+                      "value": 90
+                    }
+                  ],
+                  "image": "/team/3.webp",
+                  "stats": [
+                    {
+                      "icon": "award",
+                      "value": "11+",
+                      "label": "Years of Experience"
+                    },
+                    {
+                      "icon": "users",
+                      "value": "180+",
+                      "label": "Systems Architected"
+                    },
+                    {
+                      "icon": "trophy",
+                      "value": "10+",
+                      "label": "Security Certs"
+                    },
+                    {
+                      "icon": "trending",
+                      "value": "99.9%",
+                      "label": "Uptime Achieved"
+                    }
+                  ],
+                  "about_paragraphs": [
+                    "Rohan architects resilient cloud-native platforms and zero-trust cyber security frameworks for enterprise clients.",
+                    "He stays ahead of emerging threats and modern DevSecOps practices."
+                  ],
+                  "responsibilities": [
+                    "Defining cloud, API, and security architecture standards.",
+                    "Leading vulnerability audits and zero-trust implementations.",
+                    "Mentoring senior engineers on scalable system design."
+                  ]
+                },
+                {
+                  "slug": "neha-verma",
+                  "name": "Neha Verma",
+                  "role": "Head of Marketing",
+                  "bio": "Neha Verma is the Head of Marketing at KODEMINT with 8+ years of experience driving B2B brand growth, digital strategy, and strategic partner ecosystems. She translates complex technical capabilities into clear, compelling market value.",
+                  "email": "neha@kodemint.com",
+                  "expertise": [
+                    "Brand Strategy",
+                    "Growth Marketing",
+                    "B2B Partnerships",
+                    "Content"
+                  ],
+                  "skills": [
+                    {
+                      "name": "Brand Growth",
+                      "value": 93
+                    },
+                    {
+                      "name": "Digital Strategy",
+                      "value": 91
+                    },
+                    {
+                      "name": "Communications",
+                      "value": 95
+                    }
+                  ],
+                  "image": "/team/4.webp",
+                  "stats": [
+                    {
+                      "icon": "award",
+                      "value": "8+",
+                      "label": "Years of Experience"
+                    },
+                    {
+                      "icon": "users",
+                      "value": "120+",
+                      "label": "Campaigns Led"
+                    },
+                    {
+                      "icon": "trophy",
+                      "value": "9+",
+                      "label": "Brand Awards"
+                    },
+                    {
+                      "icon": "trending",
+                      "value": "3x",
+                      "label": "Pipeline Growth"
+                    }
+                  ],
+                  "about_paragraphs": [
+                    "Neha shapes KODEMINT’s brand voice, digital presence, and strategic B2B partnerships.",
+                    "She bridges technical capabilities with clear, compelling market storytelling."
+                  ],
+                  "responsibilities": [
+                    "Leading brand positioning and digital growth initiatives.",
+                    "Managing partner ecosystems and enterprise outreach.",
+                    "Driving content strategy and market intelligence."
+                  ]
+                },
+                {
+                  "slug": "karan-sethi",
+                  "name": "Karan Sethi",
+                  "role": "Head of Product",
+                  "bio": "Karan Sethi is the Head of Product at KODEMINT, specializing in user-centric SaaS products, UX research, and enterprise design systems. He guides product teams from initial discovery workshops through high-converting launches.",
+                  "email": "karan@kodemint.com",
+                  "expertise": [
+                    "Product Strategy",
+                    "UI/UX Systems",
+                    "Roadmapping",
+                    "User Research"
+                  ],
+                  "skills": [
+                    {
+                      "name": "Product Design",
+                      "value": 94
+                    },
+                    {
+                      "name": "UX Research",
+                      "value": 90
+                    },
+                    {
+                      "name": "Roadmapping",
+                      "value": 92
+                    }
+                  ],
+                  "image": "/team/5.webp",
+                  "stats": [
+                    {
+                      "icon": "award",
+                      "value": "8+",
+                      "label": "Years of Experience"
+                    },
+                    {
+                      "icon": "users",
+                      "value": "90+",
+                      "label": "Products Launched"
+                    },
+                    {
+                      "icon": "trophy",
+                      "value": "11+",
+                      "label": "UX Honors"
+                    },
+                    {
+                      "icon": "trending",
+                      "value": "96%",
+                      "label": "User Adoption"
+                    }
+                  ],
+                  "about_paragraphs": [
+                    "Karan translates complex business requirements into intuitive, high-converting digital products.",
+                    "He leads discovery workshops, UX research, and enterprise design systems."
+                  ],
+                  "responsibilities": [
+                    "Owning product roadmaps from discovery to launch.",
+                    "Aligning UX research with measurable business outcomes.",
+                    "Establishing scalable UI component libraries."
+                  ]
+                },
+                {
+                  "slug": "ishita-roy",
+                  "name": "Ishita Roy",
+                  "role": "Head of Human Resources",
+                  "bio": "Ishita Roy is the Head of Human Resources at KODEMINT with 9+ years of experience building high-performing engineering cultures and talent development programs. She fosters an inclusive, collaborative environment where specialists thrive.",
+                  "email": "ishita@kodemint.com",
+                  "expertise": [
+                    "Talent Acquisition",
+                    "Culture Building",
+                    "People Ops",
+                    "Leadership Coaching"
+                  ],
+                  "skills": [
+                    {
+                      "name": "People Ops",
+                      "value": 96
+                    },
+                    {
+                      "name": "Recruitment",
+                      "value": 93
+                    },
+                    {
+                      "name": "Team Culture",
+                      "value": 95
+                    }
+                  ],
+                  "image": "/team/6.webp",
+                  "stats": [
+                    {
+                      "icon": "award",
+                      "value": "9+",
+                      "label": "Years of Experience"
+                    },
+                    {
+                      "icon": "users",
+                      "value": "250+",
+                      "label": "Talents Hired"
+                    },
+                    {
+                      "icon": "trophy",
+                      "value": "8+",
+                      "label": "Culture Awards"
+                    },
+                    {
+                      "icon": "trending",
+                      "value": "95%",
+                      "label": "Retention Rate"
+                    }
+                  ],
+                  "about_paragraphs": [
+                    "Ishita builds inclusive, high-performing engineering teams and continuous learning programs at KODEMINT.",
+                    "She ensures every team member has the tools and mentorship to thrive."
+                  ],
+                  "responsibilities": [
+                    "Leading technical recruitment and talent strategy.",
+                    "Designing leadership and skill development programs.",
+                    "Fostering a collaborative, people-first workplace culture."
+                  ]
+                },
+                {
+                  "slug": "vikram-kapoor",
+                  "name": "Vikram Kapoor",
+                  "role": "Head of Finance",
+                  "bio": "Vikram Kapoor is the Head of Finance at KODEMINT with 12+ years of experience in financial strategy, enterprise contract structuring, and regulatory compliance. He ensures sustainable growth and transparent governance across global operations.",
+                  "email": "vikram@kodemint.com",
+                  "expertise": [
+                    "Financial Planning",
+                    "Enterprise Contracts",
+                    "Compliance",
+                    "Budgeting"
+                  ],
+                  "skills": [
+                    {
+                      "name": "Finance",
+                      "value": 95
+                    },
+                    {
+                      "name": "Compliance",
+                      "value": 92
+                    },
+                    {
+                      "name": "Strategy",
+                      "value": 90
+                    }
+                  ],
+                  "image": "/team/7.webp",
+                  "stats": [
+                    {
+                      "icon": "award",
+                      "value": "12+",
+                      "label": "Years of Experience"
+                    },
+                    {
+                      "icon": "users",
+                      "value": "300+",
+                      "label": "Contracts Managed"
+                    },
+                    {
+                      "icon": "trophy",
+                      "value": "10+",
+                      "label": "Finance Honors"
+                    },
+                    {
+                      "icon": "trending",
+                      "value": "100%",
+                      "label": "Audit Compliance"
+                    }
+                  ],
+                  "about_paragraphs": [
+                    "Vikram oversees financial planning, enterprise contract structuring, and regulatory compliance.",
+                    "He ensures sustainable growth and transparent client billing."
+                  ],
+                  "responsibilities": [
+                    "Managing corporate budgets and financial forecasting.",
+                    "Structuring enterprise SLAs and vendor agreements.",
+                    "Ensuring full tax and regulatory compliance."
+                  ]
+                },
+                {
+                  "slug": "ananya-das",
+                  "name": "Ananya Das",
+                  "role": "Head of Client Success",
+                  "bio": "Ananya Das is the Head of Client Success at KODEMINT with 7+ years of experience in enterprise onboarding, SLA excellence, and long-term client partnerships. She works closely with stakeholders to maximize product adoption and ROI.",
+                  "email": "ananya@kodemint.com",
+                  "expertise": [
+                    "Client Success",
+                    "SLA Management",
+                    "Account Growth",
+                    "Support"
+                  ],
+                  "skills": [
+                    {
+                      "name": "Client Success",
+                      "value": 97
+                    },
+                    {
+                      "name": "Onboarding",
+                      "value": 94
+                    },
+                    {
+                      "name": "Retention",
+                      "value": 93
+                    }
+                  ],
+                  "image": "/team/8.webp",
+                  "stats": [
+                    {
+                      "icon": "award",
+                      "value": "7+",
+                      "label": "Years of Experience"
+                    },
+                    {
+                      "icon": "users",
+                      "value": "160+",
+                      "label": "Clients Supported"
+                    },
+                    {
+                      "icon": "trophy",
+                      "value": "14+",
+                      "label": "CSAT Awards"
+                    },
+                    {
+                      "icon": "trending",
+                      "value": "99%",
+                      "label": "Client Retention"
+                    }
+                  ],
+                  "about_paragraphs": [
+                    "Ananya partners with clients post-launch to maximize product adoption, reliability, and long-term ROI.",
+                    "She leads dedicated account management and 24/7 support escalation."
+                  ],
+                  "responsibilities": [
+                    "Managing post-launch client onboarding and success plans.",
+                    "Tracking NPS, CSAT, and SLA response metrics.",
+                    "Coordinating quarterly business reviews with stakeholders."
+                  ]
+                }
+              ]
+            },
+            "contact": {
+              "eyebrow": "CONTACT US",
+              "title": "Get In",
+              "title_highlight": "Touch",
+              "subtitle": "Have a project in mind? Reach out to our team for a free consultation.",
+              "phone": "+91 98765 43210",
+              "email": "info@kodemint.com",
+              "address": "Suite 402, Tech Park, Cyber City, Gurugram, India",
+              "hours": "Mon – Sat: 9:30 AM – 7:00 PM"
+            },
+            "legal": {
+              "privacy": {
+                "title": "Privacy Policy",
+                "last_updated": "March 2026",
+                "sections": [
+                  {
+                    "heading": "Information We Collect",
+                    "body": "We may collect personal information that you provide to us, such as your name, email address, phone number, and any other details shared through our forms or communication channels."
+                  },
+                  {
+                    "heading": "How We Use Your Information",
+                    "body": "The information we collect is used to understand your needs, provide our services, respond to your inquiries, and improve your overall experience on our website."
+                  },
+                  {
+                    "heading": "Data Protection",
+                    "body": "We take appropriate security measures to protect your personal information from unauthorized access, alteration, disclosure, or misuse."
+                  },
+                  {
+                    "heading": "Information Sharing",
+                    "body": "We do not sell, trade, or rent your personal information to third parties. Your information may only be shared with trusted service providers who assist us in operating our website and delivering our services, under strict confidentiality."
+                  },
+                  {
+                    "heading": "Cookies",
+                    "body": "Our website may use cookies to enhance your browsing experience, analyze website performance, and understand user preferences. You can manage or disable cookies through your browser settings."
+                  },
+                  {
+                    "heading": "Third-Party Links",
+                    "body": "Our website may contain links to external websites. We are not responsible for the privacy practices or content of those third-party sites."
+                  },
+                  {
+                    "heading": "Changes to This Policy",
+                    "body": "We may update this Privacy Policy from time to time to reflect changes in our practices or for legal and regulatory reasons. Any updates will be posted on this page with the revised date."
+                  },
+                  {
+                    "heading": "Contact Us",
+                    "body": "If you have any questions or concerns about this Privacy Policy or how we handle your information, please feel free to contact us through our website."
+                  }
+                ]
+              },
+              "terms": {
+                "title": "Terms and Conditions",
+                "last_updated": "March 2026",
+                "sections": [
+                  {
+                    "heading": "Acceptance of Terms",
+                    "body": "By accessing and using the KODEMINT website and our IT services, you agree to comply with and be bound by these Terms and Conditions."
+                  },
+                  {
+                    "heading": "Scope of Services",
+                    "body": "KODEMINT provides web development, cyber security, UI/UX design, cloud solutions, mobile app development, and IT consulting services as defined in individual client agreements."
+                  },
+                  {
+                    "heading": "Intellectual Property",
+                    "body": "All content, trademarks, logos, source code, and design assets on this website are the intellectual property of KODEMINT unless otherwise specified in a signed contract."
+                  },
+                  {
+                    "heading": "Client Responsibilities",
+                    "body": "Clients agree to provide accurate project requirements, timely feedback, and necessary access credentials so our teams can deliver milestones on schedule."
+                  },
+                  {
+                    "heading": "Limitation of Liability",
+                    "body": "KODEMINT shall not be liable for any indirect, incidental, or consequential damages arising from the use or inability to use our website or services."
+                  },
+                  {
+                    "heading": "Governing Law",
+                    "body": "These Terms and Conditions are governed by and construed in accordance with applicable laws, without regard to conflict of law principles."
+                  },
+                  {
+                    "heading": "Contact Us",
+                    "body": "If you have any questions regarding these Terms and Conditions, please contact our team through the Contact Us page."
+                  }
+                ]
+              },
+              "disclaimer": {
+                "title": "Disclaimer",
+                "last_updated": "March 2026",
+                "sections": [
+                  {
+                    "heading": "General Information",
+                    "body": "The information provided on the KODEMINT website is for general informational purposes only and does not constitute formal legal, financial, or technical advice."
+                  },
+                  {
+                    "heading": "No Warranties",
+                    "body": "While we strive to keep all information accurate and up to date, KODEMINT makes no representations or warranties of any kind regarding completeness, accuracy, or reliability."
+                  },
+                  {
+                    "heading": "Project Outcomes",
+                    "body": "Case studies, testimonials, and service descriptions illustrate past engagements and do not guarantee identical results for every future project."
+                  },
+                  {
+                    "heading": "External Links",
+                    "body": "Our website may contain links to third-party websites. KODEMINT has no control over the content or availability of those external sites and does not endorse them."
+                  },
+                  {
+                    "heading": "Limitation of Liability",
+                    "body": "In no event will KODEMINT be liable for any loss or damage arising out of or in connection with the use of this website."
+                  },
+                  {
+                    "heading": "Contact Us",
+                    "body": "For any questions or clarifications regarding this Disclaimer, please reach out to us via our Contact Us page."
+                  }
+                ]
+              }
+            },
+            "mission": {
+              "eyebrow": "OUR MISSION",
+              "title": "Delivering Technology that Drives Real",
+              "title_highlight": "Business Growth",
+              "description": "Our mission is to provide innovative, reliable, and scalable IT solutions that empower businesses, enhance efficiency, and create lasting value.",
+              "image": "/images/mission.webp",
+              "pillars": [
+                {
+                  "icon": "rocket",
+                  "title": "Innovate",
+                  "text": "Bring modern and effective technology solutions."
+                },
+                {
+                  "icon": "trending",
+                  "title": "Enable",
+                  "text": "Help businesses operate smarter and grow faster."
+                },
+                {
+                  "icon": "shield",
+                  "title": "Ensure",
+                  "text": "Deliver secure, reliable, and long-term support."
+                }
+              ]
+            },
+            "vision": {
+              "eyebrow": "OUR VISION",
+              "title": "A Digitally Empowered Future for",
+              "title_highlight": "Businesses",
+              "description": "Our vision is to be a trusted global IT partner, driving digital transformation and creating lasting value through innovative and sustainable technology solutions.",
+              "image": "/images/vision.webp",
+              "pillars": [
+                {
+                  "icon": "target",
+                  "title": "Lead",
+                  "text": "Be a leader in innovative IT solutions."
+                },
+                {
+                  "icon": "layers",
+                  "title": "Transform",
+                  "text": "Enable digital growth across industries."
+                },
+                {
+                  "icon": "users",
+                  "title": "Create Value",
+                  "text": "Build long-term, technology-driven success."
+                }
+              ]
+            },
+            "why_choose_us": {
+              "eyebrow": "WHY CHOOSE US",
+              "title": "The Right Partner for Your",
+              "title_highlight": "Business Growth",
+              "description": "We combine expertise, innovation, and a client-first approach to deliver reliable, high-quality, and result-driven solutions.",
+              "image": "/images/why.webp",
+              "items": [
+                {
+                  "icon": "award",
+                  "title": "Proven Expertise",
+                  "text": "Backed by industry experience and a skilled team."
+                },
+                {
+                  "icon": "lightbulb",
+                  "title": "Innovative Solutions",
+                  "text": "Modern, scalable, and future-ready approaches."
+                },
+                {
+                  "icon": "users",
+                  "title": "Client-Centric Approach",
+                  "text": "Your goals and satisfaction are our top priority."
+                },
+                {
+                  "icon": "shield",
+                  "title": "Quality & Reliability",
+                  "text": "Consistent delivery with high standards of excellence."
+                }
+              ]
+            },
+            "awards": {
+              "eyebrow": "OUR ACHIEVEMENTS",
+              "title": "Awards &",
+              "title_highlight": "Recognition",
+              "subtitle": "A reflection of our commitment to innovation, quality, and delivering exceptional solutions.",
+              "items": [
+                {
+                  "icon": "trophy",
+                  "title": "IT Excellence Award",
+                  "description": "Recognized for outstanding IT services and innovation.",
+                  "year": "2024",
+                  "image": "/awards/1.webp"
+                },
+                {
+                  "icon": "award",
+                  "title": "Technology Pioneer Award",
+                  "description": "For delivering cutting-edge technology solutions.",
+                  "year": "2023",
+                  "image": "/awards/2.webp"
+                },
+                {
+                  "icon": "trending",
+                  "title": "Business Growth Award",
+                  "description": "For remarkable and sustained business growth.",
+                  "year": "2022",
+                  "image": "/awards/3.webp"
+                },
+                {
+                  "icon": "trophy",
+                  "title": "Cloud Innovation Award",
+                  "description": "Recognized for scalable cloud and DevOps excellence.",
+                  "year": "2024",
+                  "image": "/awards/1.webp"
+                },
+                {
+                  "icon": "award",
+                  "title": "Cyber Security Leader",
+                  "description": "For zero-trust security and compliance leadership.",
+                  "year": "2023",
+                  "image": "/awards/2.webp"
+                },
+                {
+                  "icon": "trending",
+                  "title": "Client Choice Award",
+                  "description": "For exceptional client satisfaction and delivery.",
+                  "year": "2022",
+                  "image": "/awards/3.webp"
+                }
+              ]
+            },
+            "projects": {
+              "eyebrow": "OUR PROJECTS",
+              "title": "Explore Our Latest",
+              "title_highlight": "Projects",
+              "subtitle": "A showcase of our recent work, highlighting the solutions we've delivered and the value we've created for our clients.",
+              "items": [
+                {
+                  "icon": "trending",
+                  "title": "Business Transformation",
+                  "category": "Strategy Consulting",
+                  "image": "/services/it-consulting.webp"
+                },
+                {
+                  "icon": "layers",
+                  "title": "Financial Optimization",
+                  "category": "Financial Consulting",
+                  "image": "/services/cloud-solutions.webp"
+                },
+                {
+                  "icon": "target",
+                  "title": "Market Expansion",
+                  "category": "Growth Strategy",
+                  "image": "/blog/blog-1.webp"
+                },
+                {
+                  "icon": "settings",
+                  "title": "Process Automation",
+                  "category": "Operational Excellence",
+                  "image": "/about/about-main.webp"
+                },
+                {
+                  "icon": "monitor",
+                  "title": "IT Infrastructure Upgrade",
+                  "category": "IT Consulting",
+                  "image": "/services/cyber-security.webp"
+                },
+                {
+                  "icon": "users",
+                  "title": "Organizational Development",
+                  "category": "People & Culture",
+                  "image": "/about/about-secondary.webp"
+                },
+                {
+                  "icon": "leaf",
+                  "title": "Sustainability Strategy",
+                  "category": "ESG Consulting",
+                  "image": "/blog/blog-2.webp"
+                },
+                {
+                  "icon": "truck",
+                  "title": "Supply Chain Optimization",
+                  "category": "Operations Consulting",
+                  "image": "/services/web-development.webp"
+                },
+                {
+                  "icon": "trending",
+                  "title": "Business Growth Program",
+                  "category": "Advisory Services",
+                  "image": "/services/mobile-app-development.webp"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
